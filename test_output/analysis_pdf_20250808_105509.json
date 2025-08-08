@@ -1,0 +1,8 @@
+{
+  "kind": "pdf",
+  "timestamp": "20250808_105509",
+  "findings": [
+    "Chunk 1: Analysis failed: 400 Client Error: Bad Request for url: https://api.openai.com/v1/chat/completions"
+  ],
+  "input_count": 2
+}
